@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Ramiro Isidro Chambi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --sidebar-color: #243b55;
+            --accent-color: #00d2ff;
+            --text-dark: #2c3e50;
+            --text-light: #ffffff;
+            --bg-canvas: #f0f2f5;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg-canvas);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Contenedor principal tipo tarjeta profesional */
+        .cv-card {
+            background: white;
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        /* Columna lateral */
+        .sidebar {
+            width: 35%;
+            background-color: var(--sidebar-color);
+            color: var(--text-light);
+            padding: 40px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Icono de Perfil SVG */
+        .profile-icon-wrapper {
+            width: 110px;
+            height: 110px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 25px;
+            border: 2px solid var(--accent-color);
+        }
+
+        .profile-icon-wrapper svg {
+            width: 60px;
+            fill: var(--accent-color);
+        }
+
+        .sidebar h2 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin: 30px 0 15px 0;
+            width: 100%;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 5px;
+        }
+
+        .contact-list {
+            width: 100%;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .contact-item {
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            word-break: break-all;
+        }
+
+        .contact-item i {
+            margin-right: 12px;
+            color: var(--accent-color);
+            width: 15px;
+            text-align: center;
+        }
+
+        /* Columna de contenido */
+        .main-content {
+            width: 65%;
+            padding: 50px;
+            color: var(--text-dark);
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: -0.5px;
+        }
+
+        .header .subtitle {
+            color: var(--accent-color);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 5px;
+            display: block;
+            text-transform: uppercase;
+        }
+
+        section {
+            margin-top: 40px;
+        }
+
+        section h3 {
+            font-size: 1.2rem;
+            color: var(--sidebar-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 0.95rem;
+            color: #555;
+            text-align: justify;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .skills-group h4 {
+            margin: 0 0 8px 0;
+            font-size: 0.9rem;
+            color: var(--sidebar-color);
+        }
+
+        .skills-group ul {
+            padding-left: 18px;
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        .skills-group li {
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .cv-card { flex-direction: column; }
+            .sidebar, .main-content { width: 100%; box-sizing: border-box; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-card">
+        <aside class="sidebar">
+            <div class="profile-icon-wrapper">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z" />
+                </svg>
+            </div>
+
+            <h2>Contacto</h2>
+            <div class="contact-list">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>ramiro.isidro@uab.edu.bo</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <span>Cochabamba, Bolivia</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <span>github.com/ramiro-isidro</span>
+                </div>
+            </div>
+
+            <h2>Certificaciones</h2>
+            <div class="contact-list">
+                <div class="contact-item">
+                    <i class="fas fa-certificate"></i>
+                    <span>CCNA - Cisco</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-certificate"></i>
+                    <span>DevNet - Cisco</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="header">
+                <h1>RAMIRO ISIDRO CHAMBI</h1>
+                <span class="subtitle">Estudiante de Ingeniería de Sistemas</span>
+            </div>
+
+            <section>
+                <h3>Perfil Profesional</h3>
+                <p>
+                    Estudiante de Ingeniería de Sistemas con sólida formación técnica orientada a la creación de soluciones eficientes. 
+                    Especializado en desarrollo web, gestión de infraestructuras de red y bases de datos relacionales. 
+                    Me destaco por mi proactividad, responsabilidad y capacidad analítica para resolver problemas complejos 
+                    dentro de entornos colaborativos y de alta exigencia técnica.
+                </p>
+            </section>
+
+            <section>
+                <h3>Habilidades Técnicas</h3>
+                <div class="skills-container">
+                    <div class="skills-group">
+                        <h4>Desarrollo & Frameworks</h4>
+                        <ul>
+                            <li>PHP, Laravel, Angular</li>
+                            <li>Python, C# .NET</li>
+                        </ul>
+                    </div>
+                    <div class="skills-group">
+                        <h4>Infraestructura & Datos</h4>
+                        <ul>
+                            <li>SQL Server (T-SQL)</li>
+                            <li>Redes y Seguridad</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>Habilidades Personales</h3>
+                <div class="skills-container">
+                    <div class="skills-group">
+                        <ul>
+                            <li>Resolución de problemas</li>
+                            <li>Comunicación técnica</li>
+                        </ul>
+                    </div>
+                    <div class="skills-group">
+                        <ul>
+                            <li>Trabajo colaborativo</li>
+                            <li>Gestión del tiempo</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
